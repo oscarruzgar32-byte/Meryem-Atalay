@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Meryem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="buton-grubu">
+        <a class="form kayit" href="form.html" target="_blank">Kayıt Ol</a>
+        <a class="form giris" href="gırıs.html" target="_blank">Giriş Yap</a>
+    </div>
+
+    <h1 class="ucret">MERYEMİN ÜCRETLERİ</h1>
+    
+    <table class="tablo">
+        <thead>                 
+            <tr>
+                <th>Saatlik</th>
+                <th>Gecelik</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Bedava</td>
+                <td>100TL</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="tel-alanı" style="margin-top: 30px; text-align: center;">
+        <h1 style="color: #444;">Telefon Numarası</h1>
+        <p style="color: #666; margin-bottom: 15px;">Numarayı görmek için lütfen hesabınıza giriş yapın.</p>
+        <a class="form giris" href="gırıs.html" style="background-color: #5865F2; color: white !important;">Telefon İçin Giriş Yap</a>
+    </div>
+
+    <h2 style="margin-top: 40px;">Hergün arayabilirsiniz evlere gelir (yatağınızın içine kadar)</h2>
+    <h2>Siz evine gitmek isterseniz: 4. Levent Lojmanları 4. Blok 8. Daire</h2>
+    <h3>Hazzı doruklara kadar yaşamak istiyorsan ara</h3>
+
+    <h1>MERYEMİN ÇALIŞMA GÜNLERİ</h1>
+    
+    <table class="tablo2">
+        <thead>
+            <tr>
+                <th>Pazartesi</th>
+                <th>Salı</th>
+                <th>Çarşamba</th>
+                <th>Perşembe</th>
+                <th>Cuma</th>
+                <th>Cumartesi</th>
+                <th>Pazar</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Her saat</td>
+                <td>Her saat</td>
+                <td>Her saat</td>
+                <td>Her saat</td>
+                <td>Her saat</td>
+                <td>Sadece geceleri</td>
+                <td>Sadece geceleri</td>
+            </tr>
+        </tbody>
+    </table>
+    <div class="sss-konteynir">
+    <h2 style="text-align: center; margin-bottom: 20px;">Sıkça Sorulan Sorular</h2>
+    
+    <div class="sss-item">
+        <div class="sss-soru">Evlere servis var mı? <span>+</span></div>
+        <div class="sss-cevap">Evet, her gün istediğiniz saatte evinize kadar geliyoruz.</div>
+    </div>
+
+    <div class="sss-item">
+        <div class="sss-soru">Ödeme yöntemi nasıl? <span>+</span></div>
+        <div class="sss-cevap">Nakit veya dijital kartlar (Papara, Hadi, Sipay) üzerinden ödeme kabul ediyoruz.</div>
+    </div>
+
+    <div class="sss-item">
+        <div class="sss-soru">Güvenilir mi? <span>+</span></div>
+        <div class="sss-cevap">Yıllardır bu sektörde en yüksek hazzı ve güveni sağlıyoruz. Referanslarımızı inceleyebilirsiniz.</div>
+    </div>
+</div>
+
+<script>
+    document.querySelectorAll('.sss-soru').forEach(item => {
+        item.addEventListener('click', () => {
+            const cevap = item.nextElementSibling;
+            cevap.style.display = cevap.style.display === 'block' ? 'none' : 'block';
+            item.querySelector('span').innerText = cevap.style.display === 'block' ? '-' : '+';
+        });
+    });
+</script>
+
+</body>
+</html>

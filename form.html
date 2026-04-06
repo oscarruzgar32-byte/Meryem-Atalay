@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Kayıt Ol</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-konteynir">
+        <h2 style="text-align: center; color: #333; margin-bottom: 25px;">Yeni Hesap Oluştur</h2>
+        
+        <form action="/kaydet/" method="POST">
+            {% csrf_token %} 
+            
+            <label>Ad:</label>
+            <input type="text" name="ad" placeholder="İsim" required>
+
+            <label>Soyad:</label>
+            <input type="text" name="soyad" placeholder="Soy isim" required>
+
+            <label>E-posta:</label>
+            <input type="email" name="email" placeholder="ex@gmail.com" required>
+
+            <label>Şifre:</label>
+            <input type="password" name="sifre" placeholder="********" required>
+
+            <label>Telefon:</label>
+            <input type="tel" name="tel" placeholder="(555)-555-5555">
+
+            <div class="butonlar">
+                <input type="reset" value="Sıfırla" class="btn sifirla">
+                <button type="submit" class="btn gonder">Gönder</button>
+            </div>
+        </form>
+        <p style="text-align: center; margin-top: 20px;">
+            <a href="MERYEM.html" style="font-size: 13px; color: #999; text-decoration: none;">← Ana Sayfaya Dön</a>
+        </p>
+    </div>
+
+</body>
+</html>
